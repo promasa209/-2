@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа №2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 10px;
+            color: black;
+        }
+
+        /* Шапка сайта */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 28px; margin: 10px 0; }
+        .header p { font-size: 18px; margin: 5px 0; font-weight: bold; }
+
+        /* Заголовки заданий */
+        .task-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 25px 0 10px 0;
+        }
+
+        /* Общий стиль для всех блоков с текстом */
+        .box-content {
+            display: flex;            /* Включаем flex для текста внутри блока */
+            align-items: center;      /* Центровка текста по вертикали */
+            justify-content: center;  /* Центровка текста по горизонтали */
+            text-align: center;
+            font-size: 12px;          /* Уменьшаем шрифт, чтобы влезал на телефонах */
+            padding: 5px;
+            border: 1px solid rgba(0,0,0,0.1);
+        }
+
+        /* Задание 1 */
+        .row-task1 { display: flex; }
+        .z1 { flex: 1; height: 60px; background-color: lightgray; border: 1px solid black; }
+
+        /* Задание 2 */
+        .z2 { width: 100%; height: 80px; background-color: lightgray; border: 1px solid black; font-size: 24px !important; }
+
+        /* Задание 3 */
+        .row-task3 { display: flex; height: 40px; margin-bottom: 5px; }
+        .red { background-color: #ff9999; }
+        .blue { background-color: #add8e6; }
+        .green { background-color: #2ecc71; }
+        .emerald { background-color: #386e53; color: white; }
+        .grey { background-color: #cccccc; }
+        .white { background-color: #ffffff; }
+
+        /* Задание 4 и 5 */
+        .flex-container {
+            display: flex;
+            background-color: #f8f9fa;
+            border: 1px solid #ccc;
+            height: 180px;
+        }
+        .task4-box {
+            flex: 1;
+            height: 80px; /* Высота самих цветных коробочек */
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Практическая работа №2</h1>
+        <p>Выполнила Бохонова Полина</p>
+        <p>Группа ИСП-209</p>
+    </div>
+
+    <div class="task-title">Задание 1 "Создать 3 блока в ряд"</div>
+    <div class="row-task1">
+        <div class="box-content z1">1 Блок</div>
+        <div class="box-content z1">2 Блок</div>
+        <div class="box-content z1">3 Блок</div>
+    </div>
+
+    <div class="task-title">Задание 2 "Большой контейнер"</div>
+    <div class="box-content z2">Привет мир</div>
+
+    <div class="task-title">Задание 3 "Расположение блоков"</div>
+    <div class="row-task3">
+        <div class="box-content red" style="width: 50%;">Первый</div>
+        <div class="box-content blue" style="width: 50%;">Второй</div>
+    </div>
+    <div class="row-task3">
+        <div class="box-content red" style="width: 16.6%;">Первый</div>
+        <div class="box-content blue" style="width: 16.6%;">Второй</div>
+        <div class="box-content green" style="width: 16.6%;">Третий</div>
+        <div class="box-content emerald" style="width: 16.6%;">Четвертый</div>
+        <div class="box-content white" style="width: 16.6%;">Пятый</div>
+        <div class="box-content grey" style="width: 16.6%;">Шестой</div>
+    </div>
+    <div class="row-task3">
+        <div class="box-content red" style="width: 25%;">Первый</div>
+        <div class="box-content blue" style="width: 25%;">Второй</div>
+        <div class="box-content red" style="width: 20%;">Первый</div>
+        <div class="box-content blue" style="width: 20%;">Второй</div>
+        <div class="box-content green" style="width: 10%;">Третий</div>
+    </div>
+
+    <div class="task-title">Задание 4 "Вертикальное расположение"</div>
+    <div class="flex-container">
+        <div class="box-content task4-box red" style="align-self: flex-start; background: #d68a8a;">Крутой блок, верно?</div>
+        <div class="box-content task4-box" style="align-self: center; background: #d6c68a;">Но посмотрите на этот</div>
+        <div class="box-content task4-box" style="align-self: flex-end; background: #8ad6cc;">Хотя чего там, этот самый крутой</div>
+    </div>
+
+<div class="task-title">Задание 5 "Отступы между блоками"</div>
+<div class="flex-container" style="height: 150px; justify-content: space-between; display: flex; background-color: #f8f9fa; border: 1px solid #ccc;">
+    
+    <!-- Устанавливаем ширину 40%, чтобы по центру осталось 20% свободного места -->
+    <div class="box-content" style="width: 40%; align-self: flex-start; background: #d68a8a; height: 80px;">
+        Крутой блок, верно?
+    </div>
+    
+    <div class="box-content" style="width: 40%; align-self: flex-end; background: #8ad6cc; height: 80px;">
+        Хотя чего там, этот самый крутой
+    </div>
+    
+</div>
+
+</body>
+</html>
